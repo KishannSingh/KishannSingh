@@ -74,7 +74,7 @@ Building projects, strengthening fundamentals, and learning by shipping.
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-kishan__leet45-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kishan_leet45/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Kishan__Singhh-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Kishan_Singhh/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-kishansingh__45-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/kishansingh_45)
 [![HackerRank](https://img.shields.io/badge/HackerRank-kishansingh00001-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/kishansingh00001)
 
