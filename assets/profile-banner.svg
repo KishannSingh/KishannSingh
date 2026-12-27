@@ -1,0 +1,32 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071426"/>
+      <stop offset="0.55" stop-color="#102B4C"/>
+      <stop offset="1" stop-color="#173B59"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="700" y1="40" x2="1100" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B9D8F5" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1000" cy="155" r="170" stroke="url(#accent)" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="1000" cy="155" r="125" stroke="url(#accent)" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="1000" cy="155" r="78" stroke="url(#accent)" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M760 250L900 110L980 190L1100 70" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="900" cy="110" r="6" fill="#38BDF8"/>
+  <circle cx="980" cy="190" r="6" fill="#A78BFA"/>
+  <circle cx="1100" cy="70" r="6" fill="#38BDF8"/>
+  <rect x="70" y="62" width="8" height="8" rx="4" fill="#38BDF8"/>
+  <text x="96" y="70" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">BUILD  •  LEARN  •  SOLVE</text>
+  <text x="70" y="150" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Kishan Singh</text>
+  <text x="72" y="195" fill="#D7E8F7" font-family="Segoe UI, Arial, sans-serif" font-size="22">Software Engineering · Full-Stack Development</text>
+  <text x="72" y="232" fill="#A9C5DD" font-family="Segoe UI, Arial, sans-serif" font-size="18">Java  |  Spring Boot  |  Angular  |  MySQL  |  DSA</text>
+  <path d="M72 270H420" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="295" fill="#91AFC9" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2">ENGINEERING PRACTICAL SOFTWARE, ONE PROJECT AT A TIME</text>
+</svg>
