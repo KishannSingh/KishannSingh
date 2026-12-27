@@ -1,54 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kishan Singh | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;font-family:'Poppins',sans-serif}
-body{background:#0d1117;color:#fff}
-header{text-align:center;padding:70px 20px;background:linear-gradient(135deg,#161b22,#0d1117)}
-header h1{font-size:55px;margin-bottom:10px}
-header h3{font-weight:400;margin-bottom:25px}
-section{max-width:1100px;margin:auto;padding:60px 25px}
-h2{color:#58a6ff;margin-bottom:25px}
-.about p{margin-bottom:15px}
-.tech{display:flex;justify-content:center;margin-top:30px}
-.tech img,.stats img{max-width:100%}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:#161b22;padding:25px;border-radius:12px;transition:.3s}
-.card:hover{transform:translateY(-8px)}
-.social{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
-.social a{text-decoration:none}
-.social img{height:45px}
-table{width:100%;border-collapse:collapse}
-th{background:#21262d}
-th,td{padding:15px;border:1px solid #30363d}
-.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
-.quote{background:#161b22;padding:30px;border-left:5px solid #58a6ff;font-style:italic}
-footer{text-align:center;padding:30px;margin-top:50px;background:#161b22}
-button{padding:12px 28px;border:none;background:#238636;color:#fff;font-size:16px;border-radius:30px;cursor:pointer}
-button:hover{background:#2ea043}
-</style></head><body>
-<header>
-<h1>👋 Hi, I'm Kishan Singh</h1>
-<h3>B.Tech (3rd Year) Student • Software Developer • Competitive Programmer</h3>
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer;Competitive+Programmer;DSA+Enthusiast;Full+Stack+Developer;Open+Source+Learner">
-<br><br>
-<img src="https://komarev.com/ghpvc/?username=KishannSingh&style=for-the-badge">
-</header>
-<section class="about"><h2>🚀 About Me</h2>
-<p>🎓 B.Tech (3rd Year) Student</p>
-<p>💻 Passionate about Software Development & Data Structures & Algorithms.</p>
-<p>🌱 Currently Learning Java, C++, Python, React, Node.js, MongoDB and System Design.</p>
-<p>🎯 Goal: Become a Software Development Engineer.</p></section>
-<section><h2>🛠 Tech Stack</h2><div class="tech"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,javascript,react,nodejs,express,mongodb,mysql,git,github,vscode,linux"></div></section>
-<section><h2>🌐 Connect With Me</h2><div class="social">
-<a href="https://github.com/KishannSingh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"></a>
-<a href="https://www.linkedin.com/in/kishansinghh/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"></a>
-<a href="https://leetcode.com/u/kishan_leet45/"><img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"></a>
-</div></section>
-<footer><h2>⭐ Thanks for Visiting!</h2><p>If you like my work, don't forget to ⭐ my repositories.</p><br>
-<a href="https://github.com/KishannSingh"><button>Visit My GitHub</button></a>
-</footer></body></html>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Kishan Singh — aspiring software engineer building full-stack applications and learning through projects.">
+  <title>Kishan Singh | Software Developer</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#121a2e;--muted:#a8b3c7;--text:#f4f7ff;--accent:#8b91ff;--line:#26324b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 0%,#20285a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+    header{padding:88px 0 58px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1.04;margin:14px 0}.lead{font-size:1.2rem;color:var(--muted);max-width:700px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 17px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-weight:650}.btn.primary{background:#656cf0;border-color:#656cf0}
+    section{padding:35px 0}.section-title{font-size:1.8rem;margin:0 0 20px}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}.card{background:linear-gradient(150deg,#17213a,#101729);border:1px solid var(--line);border-radius:18px;padding:22px}
+    .card h3{margin:0 0 8px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{font-size:.8rem;padding:4px 9px;border:1px solid var(--line);border-radius:99px;color:#cbd4e5}
+    .project-shot{width:100%;border-radius:14px;border:1px solid var(--line);margin-top:18px}.links{display:flex;gap:12px;flex-wrap:wrap}.links a{color:#c1c7ff}
+    footer{padding:45px 0 60px;color:var(--muted);border-top:1px solid var(--line);margin-top:35px}
+    @media(max-width:600px){header{padding-top:60px}.lead{font-size:1.05rem}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="eyebrow">Software Engineering · Projects · Learning</div>
+    <h1>Hi, I'm Kishan Singh<span style="color:var(--accent)">.</span></h1>
+    <p class="lead">Aspiring software engineer building practical applications, strengthening Java and DSA fundamentals, and exploring full-stack development.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/KishannSingh">Explore GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/kishansinghh/">Connect on LinkedIn</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2 class="section-title">About</h2>
+      <p class="muted">I'm a B.Tech student interested in backend engineering, full-stack development and problem solving. I learn by building projects and documenting the work in public repositories.</p>
+      <div class="tags">
+        <span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span><span class="tag">Angular</span><span class="tag">Spring Boot</span>
+        <span class="tag">MySQL</span><span class="tag">React</span><span class="tag">Git & GitHub</span>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Featured Project</h2>
+      <article class="card">
+        <div class="eyebrow">Primary Portfolio Project</div>
+        <h3>ORDERCRAFT — Full-Stack Order Management System</h3>
+        <p class="muted">A business operations application for customer and product management, Bill of Materials, sales orders, purchase orders, invoices and payments.</p>
+        <div class="tags"><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JWT</span><span class="tag">MySQL</span></div>
+        <a href="https://github.com/KishannSingh/ORDERCRAFT">
+          <img class="project-shot" src="https://raw.githubusercontent.com/KishannSingh/ORDERCRAFT/master/docs/screenshots/ordercraft-overview.webp" alt="OrderCraft dashboard and application modules">
+        </a>
+        <p><a class="links" href="https://github.com/KishannSingh/ORDERCRAFT">View source code and documentation →</a></p>
+      </article>
+    </section>
+
+    <section>
+      <h2 class="section-title">More Projects & Practice</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://github.com/KishannSingh/VoiceOfAI">VoiceOfAI</a></h3>
+          <p class="muted">Python desktop assistant prototype with speech recognition, text-to-speech and local desktop commands.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Speech</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/KishannSingh/DSA_java_kishan">Java DSA Practice</a></h3>
+          <p class="muted">Java exercises organised around arrays, searching, sorting, strings, linked lists and stacks.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Data Structures</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/KishannSingh/kishansingh_fsdcse19">Frontend Learning Lab</a></h3>
+          <p class="muted">Day-wise JavaScript and React exercises, including state, effects, a counter, to-do list and image slider.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Vite</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Find Me Online</h2>
+      <div class="links">
+        <a href="https://leetcode.com/u/Kishan_Singhh/">LeetCode</a>
+        <a href="https://www.codechef.com/users/kishansingh_45">CodeChef</a>
+        <a href="https://www.hackerrank.com/profile/kishansingh00001">HackerRank</a>
+        <a href="https://www.linkedin.com/in/kishansinghh/">LinkedIn</a>
+        <a href="https://github.com/KishannSingh">GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">Built with HTML and CSS · <a href="https://github.com/KishannSingh">Kishan Singh on GitHub</a></div></footer>
+</body>
+</html>
