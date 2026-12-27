@@ -1,188 +1,107 @@
-<h1 align="center">Hi 👋, I'm Kishan Singh</h1>
+<div align="center">
 
-<h3 align="center">
-B.Tech (3rd Year) Student • Aspiring Software Engineer • Competitive Programmer
-</h3>
+# Hi, I'm Kishan Singh 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer;Competitive+Programmer;DSA+Enthusiast;Full-Stack+Developer;Open+Source+Learner" />
+### Aspiring Software Engineer | Full-Stack Developer | Problem Solver
 
-<br>
+Building projects, strengthening fundamentals, and learning by shipping.
 
-<img src="https://komarev.com/ghpvc/?username=KishannSingh&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+[![Profile Views](https://komarev.com/ghpvc/?username=KishannSingh&style=for-the-badge&color=0e75b6)](https://github.com/KishannSingh)
+[![GitHub followers](https://img.shields.io/github/followers/KishannSingh?style=for-the-badge&logo=github)](https://github.com/KishannSingh?tab=followers)
 
-</p>
+</div>
 
 ---
 
-# 🚀 About Me
+## About Me
 
-🎓 B.Tech (3rd Year) Student
+- 🎓 B.Tech student focused on software development.
+- 💻 Interested in Data Structures & Algorithms and full-stack development.
+- 🌱 Exploring Java, C++, Python, JavaScript and modern web technologies.
+- 🎯 Working towards becoming a strong, well-rounded software engineer.
+- 🤝 Open to learning, collaboration and meaningful project opportunities.
 
-💻 Passionate about
+## Tech Stack
 
-- Data Structures & Algorithms
-- Software Development
-- Full Stack Development
-- Problem Solving
+**Languages**
 
-🌱 Currently Learning
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- Java
-- C++
-- Python
-- React
-- Node.js
-- Express.js
-- MongoDB
-- System Design
+**Web & Database**
 
-🎯 Goal
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-> Become a Software Development Engineer (SDE)
+**Tools**
 
----
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-# 🛠 Tech Stack
+## Featured Projects
 
-<p align="center">
+| Project | What to explore |
+| --- | --- |
+| [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) | An AI-focused project |
+| [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) | A software project |
+| [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) | Java and Data Structures & Algorithms practice |
+| [kishansingh_fsdcse19](https://github.com/KishannSingh/kishansingh_fsdcse19) | Web development work |
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,javascript,react,nodejs,express,mongodb,mysql,git,github,vscode,linux"/>
+## GitHub Activity
 
-</p>
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KishannSingh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kishan's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishannSingh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-# 🌐 Connect With Me
+<img src="https://streak-stats.demolab.com?user=KishannSingh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KishannSingh&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
 
-<a href="https://github.com/KishannSingh">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+</div>
 
-<a href="https://www.linkedin.com/in/kishansinghh/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## Coding Profiles
 
-<a href="https://leetcode.com/u/kishan_leet45/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<div align="center">
 
-<a href="https://www.codechef.com/users/kishansingh_45">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef"/>
-</a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-kishan__leet45-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kishan_leet45/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-kishansingh__45-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/kishansingh_45)
+[![HackerRank](https://img.shields.io/badge/HackerRank-kishansingh00001-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/kishansingh00001)
 
-<a href="https://www.hackerrank.com/profile/kishansingh00001">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank"/>
-</a>
+</div>
 
-</p>
+## Current Focus
 
----
+- Strengthening DSA and problem-solving skills.
+- Building practical full-stack projects.
+- Improving code quality, debugging and core CS fundamentals.
+- Learning consistently and contributing to open source.
 
-# 💻 Competitive Programming
+## Connect With Me
 
-| Platform | Link |
-|----------|------|
-| 🟠 LeetCode | https://leetcode.com/u/kishan_leet45/ |
-| 🟤 CodeChef | https://www.codechef.com/users/kishansingh_45 |
-| 🟢 HackerRank | https://www.hackerrank.com/profile/kishansingh00001 |
+<div align="center">
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-KishannSingh-181717?style=for-the-badge&logo=github)](https://github.com/KishannSingh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kishan%20Singh-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kishansinghh/)
 
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KishannSingh&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishannSingh&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=KishannSingh&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=KishannSingh&theme=tokyonight&no-frame=true&row=1&column=7"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KishannSingh&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 📚 Currently Learning
-
-- Data Structures & Algorithms
-- Object Oriented Programming
-- DBMS
-- Operating System
-- Computer Networks
-- React.js
-- Node.js
-- MongoDB
-- Express.js
-
----
-
-# 🎯 2026 Goals
-
-✅ Solve 1000+ DSA Problems
-
-✅ Improve LeetCode & CodeChef Rating
-
-✅ Build Full Stack Projects
-
-✅ Contribute to Open Source
-
-✅ Secure an SDE Internship
-
----
-
-# ⚡ Fun Fact
-
-```cpp
-while(!success)
-{
-    learn();
-    code();
-    debug();
-    repeat();
-}
-```
+</div>
 
 ---
 
 <div align="center">
 
-### 💡 Favorite Quote
+*“Great software is built one thoughtful iteration at a time.”*
 
-> **"Programs must be written for people to read, and only incidentally for machines to execute."**  
-> — Harold Abelson
-
-⭐ Thanks for visiting my profile!
-
-If you like my projects, don't forget to ⭐ them.
-
-🚀 Happy Coding!
+**Thanks for visiting! If you find something useful, feel free to star a repository.** ⭐
 
 </div>
-
