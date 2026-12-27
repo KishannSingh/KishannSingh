@@ -53,7 +53,7 @@ Building projects, strengthening fundamentals, and learning by shipping.
 | Project | What to explore |
 | --- | --- |
 | [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) | An AI-focused project |
-| [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) | A software project |
+| [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) | Full-stack order management app built with Angular, Java Spring Boot, JWT and MySQL; includes customers, products, BOM, sales, procurement, invoices and payments. |
 | [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) | Java and Data Structures & Algorithms practice |
 | [kishansingh_fsdcse19](https://github.com/KishannSingh/kishansingh_fsdcse19) | Web development work |
 
