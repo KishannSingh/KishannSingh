@@ -1,72 +1,80 @@
 <div align="center">
 
-# Hi, I'm Kishan Singh 👋
+# Kishan Singh
 
-### Aspiring Software Engineer | Full-Stack Developer | Problem Solver
+### Aspiring Software Engineer · Full-Stack Developer · Problem Solver
 
-Building projects, strengthening fundamentals, and learning by shipping.
+I enjoy turning ideas into working software, learning core computer science concepts, and improving through hands-on projects.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=KishannSingh&style=for-the-badge&color=0e75b6)](https://github.com/KishannSingh)
-[![GitHub followers](https://img.shields.io/github/followers/KishannSingh?style=for-the-badge&logo=github)](https://github.com/KishannSingh?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/KishannSingh?style=flat&logo=github)](https://github.com/KishannSingh?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=KishannSingh&style=flat)](https://github.com/KishannSingh)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-- 🎓 B.Tech student focused on software development.
-- 💻 Interested in Data Structures & Algorithms and full-stack development.
-- 🌱 Exploring Java, C++, Python, JavaScript and modern web technologies.
-- 🎯 Working towards becoming a strong, well-rounded software engineer.
-- 🤝 Open to learning, collaboration and meaningful project opportunities.
+- 🎓 B.Tech student focused on software engineering.
+- 🧩 Practising Data Structures & Algorithms with Java.
+- 🛠️ Building full-stack applications with Angular, Java, Spring Boot and MySQL.
+- 🐍 Exploring Python through desktop automation and voice-assistant projects.
+- 📚 Interested in clean code, backend development and practical problem solving.
 
-## Tech Stack
+## Tech I Work With
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Web & Database**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,angular,spring,mysql,html,css,react,git,github,vscode" alt="Java, Python, JavaScript, TypeScript, Angular, Spring, MySQL, HTML, CSS, React, Git, GitHub and VS Code" />
+</p>
 
 ## Featured Projects
 
-| Project | What to explore |
-| --- | --- |
-| [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) | **Featured project:** full-stack order management app built with Angular, Java Spring Boot, JWT and MySQL; includes customers, products, BOM, sales, procurement, invoices and payments. |
-| [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) | An AI-focused project |
-| [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) | Java and Data Structures & Algorithms practice |
-| [kishansingh_fsdcse19](https://github.com/KishannSingh/kishansingh_fsdcse19) | Web development work |
+### 1. [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) — Full-Stack Order Management System
+
+Angular 22 · TypeScript · Java 25 · Spring Boot · Spring Security · JWT · MySQL
+
+A business operations application covering customer and product management, Bill of Materials (BOM), sales orders, purchase orders, invoices and payments. It includes a dashboard, global search and protected API routes.
+
+<p align="center">
+  <a href="https://github.com/KishannSingh/ORDERCRAFT">
+    <img src="https://raw.githubusercontent.com/KishannSingh/ORDERCRAFT/master/docs/screenshots/ordercraft-overview.webp" alt="OrderCraft application dashboard and modules" width="100%" />
+  </a>
+</p>
+
+[Explore the source code and screenshots →](https://github.com/KishannSingh/ORDERCRAFT)
+
+### 2. [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) — Python Voice-Controlled Desktop Assistant
+
+Python · Tkinter · SpeechRecognition · pyttsx3 · PyAutoGUI
+
+A Windows-focused desktop assistant prototype that listens for voice commands and can open mapped applications or websites, speak responses, search Wikipedia, type text and capture screenshots.
+
+[Explore VoiceOfAI →](https://github.com/KishannSingh/VoiceOfAI)
+
+### 3. [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) — Java DSA Practice
+
+Java · Arrays · Searching · Sorting · Strings · Linked Lists · Stacks
+
+A collection of Java programs and practice exercises organised by topic.
+
+[Explore Java DSA practice →](https://github.com/KishannSingh/DSA_java_kishan)
+
+### 4. [kishansingh_fsdcse19](https://github.com/KishannSingh/kishansingh_fsdcse19) — Frontend Learning Lab
+
+JavaScript · React · Vite · HTML · CSS
+
+Day-wise frontend exercises covering JavaScript fundamentals, React state and effects, counters, a to-do list and an image slider.
+
+[Explore frontend exercises →](https://github.com/KishannSingh/kishansingh_fsdcse19)
 
 ## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KishannSingh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kishan's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishannSingh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KishannSingh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishannSingh&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=KishannSingh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KishannSingh&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KishannSingh&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
 
 </div>
 
@@ -80,19 +88,12 @@ Building projects, strengthening fundamentals, and learning by shipping.
 
 </div>
 
-## Current Focus
-
-- Strengthening DSA and problem-solving skills.
-- Building practical full-stack projects.
-- Improving code quality, debugging and core CS fundamentals.
-- Learning consistently and contributing to open source.
-
-## Connect With Me
+## Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-KishannSingh-181717?style=for-the-badge&logo=github)](https://github.com/KishannSingh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kishan%20Singh-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kishansinghh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kishan%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishansinghh/)
+[![GitHub](https://img.shields.io/badge/GitHub-KishannSingh-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KishannSingh)
 
 </div>
 
@@ -100,8 +101,6 @@ Building projects, strengthening fundamentals, and learning by shipping.
 
 <div align="center">
 
-*“Great software is built one thoughtful iteration at a time.”*
-
-**Thanks for visiting! If you find something useful, feel free to star a repository.** ⭐
+*Thanks for visiting. Feel free to explore the repositories and share feedback.*
 
 </div>
