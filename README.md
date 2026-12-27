@@ -1,10 +1,10 @@
-<div align="center">
+![Kishan Singh — Software Engineering](https://raw.githubusercontent.com/KishannSingh/KishannSingh/main/assets/profile-banner.svg)
 
-# Kishan Singh
+<div align="center">
 
 ### Aspiring Software Engineer · Full-Stack Developer · Problem Solver
 
-I enjoy turning ideas into working software, learning core computer science concepts, and improving through hands-on projects.
+I build practical applications, strengthen my computer science fundamentals, and learn by shipping projects.
 
 [![GitHub followers](https://img.shields.io/github/followers/KishannSingh?style=flat&logo=github)](https://github.com/KishannSingh?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=KishannSingh&style=flat)](https://github.com/KishannSingh)
@@ -13,57 +13,57 @@ I enjoy turning ideas into working software, learning core computer science conc
 
 ---
 
-## About
+## About Me
 
 - 🎓 B.Tech student focused on software engineering.
-- 🧩 Practising Data Structures & Algorithms with Java.
-- 🛠️ Building full-stack applications with Angular, Java, Spring Boot and MySQL.
-- 🐍 Exploring Python through desktop automation and voice-assistant projects.
-- 📚 Interested in clean code, backend development and practical problem solving.
+- 💻 Building full-stack applications with **Angular, Java, Spring Boot and MySQL**.
+- 🧠 Practising **Data Structures & Algorithms in Java**.
+- 🐍 Exploring Python, desktop automation and voice interfaces.
+- 🎯 Interested in backend engineering, clean code and solving practical problems.
 
-## Tech I Work With
+## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,angular,spring,mysql,html,css,react,git,github,vscode" alt="Java, Python, JavaScript, TypeScript, Angular, Spring, MySQL, HTML, CSS, React, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,typescript,angular,mysql,html,css,react,git,github,vscode" alt="Java, Spring Boot, Python, JavaScript, TypeScript, Angular, MySQL, HTML, CSS, React, Git, GitHub and VS Code" />
 </p>
 
 ## Featured Projects
 
-### 1. [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) — Full-Stack Order Management System
+### ⭐ [ORDERCRAFT](https://github.com/KishannSingh/ORDERCRAFT) — Full-Stack Order Management System
 
-Angular 22 · TypeScript · Java 25 · Spring Boot · Spring Security · JWT · MySQL
+**Angular · TypeScript · Java · Spring Boot · Spring Security · JWT · MySQL**
 
-A business operations application covering customer and product management, Bill of Materials (BOM), sales orders, purchase orders, invoices and payments. It includes a dashboard, global search and protected API routes.
+My primary portfolio project: a business operations application for customers, products, Bill of Materials (BOM), sales orders, purchase orders, invoices and payments. It includes a dashboard, global search and protected API routes.
 
 <p align="center">
   <a href="https://github.com/KishannSingh/ORDERCRAFT">
-    <img src="https://raw.githubusercontent.com/KishannSingh/ORDERCRAFT/master/docs/screenshots/ordercraft-overview.webp" alt="OrderCraft application dashboard and modules" width="100%" />
+    <img src="https://raw.githubusercontent.com/KishannSingh/ORDERCRAFT/master/docs/screenshots/ordercraft-overview.webp" alt="OrderCraft application overview" width="100%" />
   </a>
 </p>
 
-[Explore the source code and screenshots →](https://github.com/KishannSingh/ORDERCRAFT)
+[View ORDERCRAFT source, setup guide and screenshots →](https://github.com/KishannSingh/ORDERCRAFT)
 
-### 2. [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) — Python Voice-Controlled Desktop Assistant
+### [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) — Python Voice-Controlled Desktop Assistant
 
-Python · Tkinter · SpeechRecognition · pyttsx3 · PyAutoGUI
+**Python · Tkinter · SpeechRecognition · pyttsx3 · PyAutoGUI**
 
-A Windows-focused desktop assistant prototype that listens for voice commands and can open mapped applications or websites, speak responses, search Wikipedia, type text and capture screenshots.
+A Windows desktop-assistant prototype that recognises spoken commands, responds with speech, opens mapped applications and websites, looks up Wikipedia summaries, types text and captures screenshots.
 
 [Explore VoiceOfAI →](https://github.com/KishannSingh/VoiceOfAI)
 
-### 3. [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) — Java DSA Practice
+### [DSA_java_kishan](https://github.com/KishannSingh/DSA_java_kishan) — Java DSA Practice
 
-Java · Arrays · Searching · Sorting · Strings · Linked Lists · Stacks
+**Java · Arrays · Searching · Sorting · Strings · Linked Lists · Stacks**
 
-A collection of Java programs and practice exercises organised by topic.
+Topic-wise Java programs and exercises covering programming fundamentals and core data structures and algorithms.
 
 [Explore Java DSA practice →](https://github.com/KishannSingh/DSA_java_kishan)
 
-### 4. [kishansingh_fsdcse19](https://github.com/KishannSingh/kishansingh_fsdcse19) — Frontend Learning Lab
+### [Frontend Learning Lab](https://github.com/KishannSingh/kishansingh_fsdcse19)
 
-JavaScript · React · Vite · HTML · CSS
+**JavaScript · React · Vite · HTML · CSS**
 
-Day-wise frontend exercises covering JavaScript fundamentals, React state and effects, counters, a to-do list and an image slider.
+Day-wise exercises covering JavaScript fundamentals, asynchronous programming and React components, state and effects.
 
 [Explore frontend exercises →](https://github.com/KishannSingh/kishansingh_fsdcse19)
 
@@ -101,6 +101,6 @@ Day-wise frontend exercises covering JavaScript fundamentals, React state and ef
 
 <div align="center">
 
-*Thanks for visiting. Feel free to explore the repositories and share feedback.*
+*Thanks for visiting. Feel free to explore my work and share feedback.*
 
 </div>
