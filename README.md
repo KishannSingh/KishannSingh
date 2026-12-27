@@ -35,13 +35,7 @@ I build practical applications, strengthen my computer science fundamentals, and
 
 My primary portfolio project: a business operations application for customers, products, Bill of Materials (BOM), sales orders, purchase orders, invoices and payments. It includes a dashboard, global search and protected API routes.
 
-<p align="center">
-  <a href="https://github.com/KishannSingh/ORDERCRAFT">
-    <img src="https://raw.githubusercontent.com/KishannSingh/ORDERCRAFT/master/docs/screenshots/ordercraft-overview.webp" alt="OrderCraft application overview" width="100%" />
-  </a>
-</p>
-
-[View ORDERCRAFT source, setup guide and screenshots →](https://github.com/KishannSingh/ORDERCRAFT)
+[View ORDERCRAFT source and setup guide →](https://github.com/KishannSingh/ORDERCRAFT)
 
 ### [VoiceOfAI](https://github.com/KishannSingh/VoiceOfAI) — Python Voice-Controlled Desktop Assistant
 
